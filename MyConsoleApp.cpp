@@ -3,9 +3,16 @@
 
 #include <iostream>
 
+int Subtract(int firstNumber, int secondNumber)
+{
+    return firstNumber - secondNumber;
+}
+
 int main()
 {
     std::cout << "Hello World! from c ++ , lets trying .. \n";
+
+    std::cout << "10 - 4 = " << Subtract(10, 4) << '\n';
 
 
 }
