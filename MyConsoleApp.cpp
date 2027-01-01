@@ -9,7 +9,7 @@ int main()
     cout << number1 + number2 << endl;
     cout << "Multiplication: "<< number1 * number2 << endl;
     cout<<"not the end , just it is improvment"<<endl;
-
+    cout<<".............................................."<<endl;
 
     return 0;
 }
